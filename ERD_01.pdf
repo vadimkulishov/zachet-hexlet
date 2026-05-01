@@ -1,0 +1,152 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6154 >>
+stream
+BT 0 0 0 rg /F2 16 Tf 240 565 Td (ER Diagram: Materials Management Database) Tj ET
+BT 0.3 0.3 0.3 rg /F1 10 Tf 318 545 Td (Big Package / SQLite schema) Tj ET
+q 0.1 0.1 0.1 RG 1.2 w 260 423.0 m 245 495.0 l S Q
+q 1 1 1 rg 1 1 1 RG 210.5 454.0 84 14 re B Q
+BT 0 0 0 rg /F1 5 Tf 226.1 458.0 Td (material_type_id -> id) Tj ET
+BT 0.25 0.25 0.25 rg /F2 7 Tf 263 426.0 Td (N) Tj ET
+BT 0.25 0.25 0.25 rg /F2 7 Tf 248 498.0 Td (1) Tj ET
+q 0.1 0.1 0.1 RG 1.2 w 500.0 210 m 355.0 321 l S Q
+q 1 1 1 rg 1 1 1 RG 385.5 260.5 84 14 re B Q
+BT 0 0 0 rg /F1 5 Tf 407.1 264.5 Td (material_id -> id) Tj ET
+BT 0.25 0.25 0.25 rg /F2 7 Tf 503.0 213 Td (N) Tj ET
+BT 0.25 0.25 0.25 rg /F2 7 Tf 358.0 324 Td (1) Tj ET
+q 0.1 0.1 0.1 RG 1.2 w 500.0 210 m 600.0 393 l S Q
+q 1 1 1 rg 1 1 1 RG 508.0 296.5 84 14 re B Q
+BT 0 0 0 rg /F1 5 Tf 529.6 300.5 Td (supplier_id -> id) Tj ET
+BT 0.25 0.25 0.25 rg /F2 7 Tf 503.0 213 Td (N) Tj ET
+BT 0.25 0.25 0.25 rg /F2 7 Tf 603.0 396 Td (1) Tj ET
+q 0.1 0.1 0.1 RG 1.2 w 220.0 210 m 355.0 321 l S Q
+q 1 1 1 rg 1 1 1 RG 245.5 260.5 84 14 re B Q
+BT 0 0 0 rg /F1 5 Tf 267.1 264.5 Td (material_id -> id) Tj ET
+BT 0.25 0.25 0.25 rg /F2 7 Tf 223.0 213 Td (N) Tj ET
+BT 0.25 0.25 0.25 rg /F2 7 Tf 358.0 324 Td (1) Tj ET
+q 0.82 0.17 0.22 rg 0 0 0 RG 55 501 190 24 re B Q
+BT 1 1 1 rg /F2 9 Tf 121.92 509 Td (material_type) Tj ET
+q 1 0.94 0.62 rg 0.25 0.25 0.25 RG 55 483 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 61 488 Td (PK id) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 173 488 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 55 465 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 61 470 Td (   name) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 173 470 Td (TEXT UNIQUE) Tj ET
+q 0.82 0.17 0.22 rg 0 0 0 RG 260 501 190 24 re B Q
+BT 1 1 1 rg /F2 9 Tf 337.72 509 Td (material) Tj ET
+q 1 0.94 0.62 rg 0.25 0.25 0.25 RG 260 483 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 488 Td (PK id) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 488 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 260 465 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 470 Td (   title) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 470 Td (TEXT) Tj ET
+q 0.78 0.9 1 rg 0.25 0.25 0.25 RG 260 447 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 452 Td (FK material_type_id) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 452 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 260 429 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 434 Td (   image) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 434 Td (TEXT) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 260 411 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 416 Td (   price) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 416 Td (REAL) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 260 393 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 398 Td (   quantity) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 398 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 260 375 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 380 Td (   min_quantity) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 380 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 260 357 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 362 Td (   package_quantity) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 362 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 260 339 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 344 Td (   unit) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 344 Td (TEXT) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 260 321 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 266 326 Td (   description) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 378 326 Td (TEXT) Tj ET
+q 0.82 0.17 0.22 rg 0 0 0 RG 505 501 190 24 re B Q
+BT 1 1 1 rg /F2 9 Tf 582.72 509 Td (supplier) Tj ET
+q 1 0.94 0.62 rg 0.25 0.25 0.25 RG 505 483 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 511 488 Td (PK id) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 623 488 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 505 465 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 511 470 Td (   name) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 623 470 Td (TEXT) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 505 447 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 511 452 Td (   supplier_type) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 623 452 Td (TEXT) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 505 429 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 511 434 Td (   inn) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 623 434 Td (TEXT) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 505 411 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 511 416 Td (   quality_rating) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 623 416 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 505 393 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 511 398 Td (   start_date) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 623 398 Td (TEXT) Tj ET
+q 0.82 0.17 0.22 rg 0 0 0 RG 125 186 190 24 re B Q
+BT 1 1 1 rg /F2 9 Tf 166.0 194 Td (material_quantity_history) Tj ET
+q 1 0.94 0.62 rg 0.25 0.25 0.25 RG 125 168 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 131 173 Td (PK id) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 243 173 Td (INTEGER) Tj ET
+q 0.78 0.9 1 rg 0.25 0.25 0.25 RG 125 150 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 131 155 Td (FK material_id) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 243 155 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 125 132 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 131 137 Td (   change_date) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 243 137 Td (TEXT) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 125 114 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 131 119 Td (   change_amount) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 243 119 Td (INTEGER) Tj ET
+q 1 1 1 rg 0.25 0.25 0.25 RG 125 96 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 131 101 Td (   comment) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 243 101 Td (TEXT) Tj ET
+q 0.82 0.17 0.22 rg 0 0 0 RG 405 186 190 24 re B Q
+BT 1 1 1 rg /F2 9 Tf 463.28 194 Td (material_supplier) Tj ET
+q 1 0.94 0.62 rg 0.25 0.25 0.25 RG 405 168 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 411 173 Td (PK id) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 523 173 Td (INTEGER) Tj ET
+q 0.78 0.9 1 rg 0.25 0.25 0.25 RG 405 150 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 411 155 Td (FK material_id) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 523 155 Td (INTEGER) Tj ET
+q 0.78 0.9 1 rg 0.25 0.25 0.25 RG 405 132 190 18 re B Q
+BT 0 0 0 rg /F1 7 Tf 411 137 Td (FK supplier_id) Tj ET
+BT 0.3 0.3 0.3 rg /F1 6 Tf 523 137 Td (INTEGER) Tj ET
+q 1 0.94 0.62 rg 0 0 0 RG 55 35 18 12 re B Q
+BT 0 0 0 rg /F1 8 Tf 80 38 Td (PK - primary key) Tj ET
+q 0.78 0.9 1 rg 0 0 0 RG 185 35 18 12 re B Q
+BT 0 0 0 rg /F1 8 Tf 210 38 Td (FK - foreign key) Tj ET
+q 1 1 1 rg 0 0 0 RG 325 35 18 12 re B Q
+BT 0 0 0 rg /F1 8 Tf 350 38 Td (Regular attribute) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6608
+%%EOF
